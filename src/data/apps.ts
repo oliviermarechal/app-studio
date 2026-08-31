@@ -273,7 +273,7 @@ export const apps: App[] = [
       {
         title: "1. Data Collection",
         content:
-          "Elocute collects nothing. There is no account, no server and no analytics. Your recordings are written to storage on your iPhone, analysed there, and never uploaded \u2014 there is nowhere for them to go.",
+          "Elocute has no account system and no analytics. Your recordings are written to storage on your iPhone, analysed there, and never uploaded. The only information that leaves your device is your subscription status.",
       },
       {
         title: "2. Speech Recognition",
@@ -283,13 +283,19 @@ export const apps: App[] = [
       {
         title: "3. Third-Party Services",
         content:
-          "Elocute uses no third-party SDKs. Subscriptions are handled by Apple through StoreKit: the app asks the App Store whether a subscription is active and receives a yes or no. Payment details are never seen by the app.",
+          "Elocute uses one third-party service, and only for subscriptions:",
         items: [
           {
             label: "Apple (App Store)",
             description:
-              "Processes subscription purchases and renewals.",
+              "Processes subscription purchases and renewals. Payment details are never seen by the app.",
             url: "https://www.apple.com/legal/privacy/",
+          },
+          {
+            label: "RevenueCat",
+            description:
+              "Manages subscription state. It receives the purchase transaction and an anonymous identifier for this install \u2014 no name, no email, and never any audio or transcript.",
+            url: "https://www.revenuecat.com/privacy",
           },
         ],
       },
@@ -301,7 +307,7 @@ export const apps: App[] = [
       {
         title: "5. Analytics & Tracking",
         content:
-          "None. Elocute has no analytics, no crash reporting and no advertising identifier, and makes no network requests of its own.",
+          "None. Elocute has no analytics, no crash reporting and no advertising identifier. It makes no network request of its own beyond checking your subscription.",
       },
       {
         title: "6. Children's Privacy",
