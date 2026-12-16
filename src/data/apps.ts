@@ -260,64 +260,83 @@ export const apps: App[] = [
     ],
   },
   {
-    slug: "elocute",
-    name: "Elocute",
-    tagline: "Count the ums. Fix the pace.",
+    slug: "tonora",
+    name: "Tonora",
+    tagline: "Copy any look. Apply it to your video.",
     description:
-      "Elocute measures how you speak. Talk for thirty seconds and it reports the hesitations it can prove, your pace against a comfortable band, how long your silences run, whether your pitch moves, and whether you fade out at the end of sentences. It reports a floor rather than a total \u2014 if it says seven, you said at least seven. Everything is measured on the device; no audio ever leaves it.",
+      "Tonora turns any image into a custom color grade for your videos. Pick a reference photo, Tonora builds a matching LUT, and you fine-tune it while protecting skin tones. Export the graded video and the .cube LUT for CapCut, Premiere, DaVinci Resolve or Final Cut. All processing happens on your iPhone.",
     supportEmail: "contact@getevox.fit",
-    icon: "/icons/elocute.png",
-    stack: ["Swift", "SwiftUI", "SwiftData", "Accelerate", "StoreKit 2"],
+    icon: "/icons/tonora.png",
+    stack: ["Swift", "SwiftUI", "Core Image", "AVFoundation", "Metal"],
     status: "coming-soon",
     privacySections: [
       {
         title: "1. Data Collection",
         content:
-          "Elocute has no account system and no analytics. Your recordings are written to storage on your iPhone, analysed there, and never uploaded. The only information that leaves your device is your subscription status.",
+          "Tonora has no account system, no analytics and no advertising. Your videos, reference images and saved looks are processed and stored on your iPhone only and are never uploaded.",
       },
       {
-        title: "2. Speech Recognition",
+        title: "2. Photos & Videos",
         content:
-          "Transcription runs on the device using Apple's on-device speech models. Audio is not sent to Apple or to anyone else for recognition.",
+          "You choose the videos and images to import with the system photo picker, so Tonora only sees the items you select. When you export, Tonora asks for permission to add the graded video to your photo library. It does not read the rest of your library.",
       },
       {
         title: "3. Third-Party Services",
-        content:
-          "Elocute uses one third-party service, and only for subscriptions:",
+        content: "Tonora uses the following third-party services:",
         items: [
           {
             label: "Apple (App Store)",
             description:
-              "Processes subscription purchases and renewals. Payment details are never seen by the app.",
+              "Processes subscription and in-app purchases. Payment details are never seen by the app.",
             url: "https://www.apple.com/legal/privacy/",
           },
           {
             label: "RevenueCat",
             description:
-              "Manages subscription state. It receives the purchase transaction and an anonymous identifier for this install \u2014 no name, no email, and never any audio or transcript.",
+              "Manages subscription status. It receives the purchase transaction and an anonymous identifier for this install \u2014 no name, no email, and never any of your media.",
             url: "https://www.revenuecat.com/privacy",
           },
         ],
       },
       {
-        title: "4. Data Storage",
+        title: "4. Feedback",
         content:
-          "Recordings and session history are stored on the device only. Settings \u2192 Delete all recordings removes every session and its audio permanently. Deleting the app removes them too.",
+          "If you use the in-app feedback form, the email address and message you type are sent to us, together with the app version, device model, iOS version and language, so we can reply. This is the only personal data Tonora can send, and only when you submit the form.",
       },
       {
-        title: "5. Analytics & Tracking",
+        title: "5. Data Storage",
         content:
-          "None. Elocute has no analytics, no crash reporting and no advertising identifier. It makes no network request of its own beyond checking your subscription.",
+          "Saved looks and settings are stored locally on your device. There is no cloud sync and no remote database. Deleting the app removes all of its data.",
       },
       {
-        title: "6. Children's Privacy",
+        title: "6. Analytics & Tracking",
         content:
-          "Elocute is not directed at children under 13, and collects no data from anyone of any age.",
+          "None. Tonora has no analytics, no crash reporting, no advertising identifier and does not track you across apps or websites.",
       },
       {
-        title: "7. Changes to This Policy",
+        title: "7. In-App Purchases",
         content:
-          "Any change to this policy appears on this page with an updated date. Since the app has no way to send us anything, a change would be about clarity rather than about new collection.",
+          "Tonora offers optional subscriptions and a one-time purchase. Transactions are processed by Apple through RevenueCat. You can manage or cancel subscriptions at any time in your Apple ID settings.",
+      },
+      {
+        title: "8. Children's Privacy",
+        content:
+          "Tonora is not directed at children under 13 and does not knowingly collect personal information from children.",
+      },
+      {
+        title: "9. Your Rights",
+        content:
+          "To access or delete feedback you sent us, contact us at contact@getevox.fit. All other data stays on your device and can be deleted by uninstalling the app.",
+      },
+      {
+        title: "10. Changes to This Policy",
+        content:
+          "We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated date.",
+      },
+      {
+        title: "11. Contact",
+        content:
+          "If you have any questions about this privacy policy, please contact us at contact@getevox.fit.",
       },
     ],
   },
